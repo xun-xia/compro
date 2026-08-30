@@ -1,15 +1,16 @@
-read = open("shell.in")
-lines = read.readlines()
-n = int(lines[0])
-steps = [tuple(map(int, line.split())) for line in lines[1:]]
+with open("shell.in", "r") as read:
+    lines = read.readlines()
+
 correct = [0, 0, 0]
 
 for i in range(1, 4):
-    p = i
-    for j, (a, b, g) in enumerate(steps):
-        p = b if p == a else a if p == b else p
-        if p == g:
+    pebble = i
+    for line in lines[1:]:
+        a, b, g = map(int, line.strip().split())
+        pebble = a if pebble == b else b if pebble == a else pebble
+
+        if pebble == g:
             correct[i - 1] += 1
 
-
-print(max(correct), file=open("shell.out", "w"))
+with open("shell.out", "w") as write:
+    print(max(correct), file=write)
