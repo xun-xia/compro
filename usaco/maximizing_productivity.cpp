@@ -25,13 +25,16 @@ int main()
         int v, s;
         cin >> v >> s;
 
-        int ans;
+        int count;
         for (int j = 0; j < n; j++) {
             if (visits[j] + s <= closes[j]) 
-                ans++;
+                count++;
         }
 
-        cout << ans << "\n";
+        if (count > v)
+            cout << "YES\n";
+        else
+            cout << "NO\n";
     }
 
     
