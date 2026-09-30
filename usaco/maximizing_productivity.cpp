@@ -71,7 +71,7 @@ int main()
     for (int i = 0; i < q; i++) {
         int v, s;
         cin >> v >> s;
-        int ans = n - (lower_bound(closes.begin(), closes.end(), s + 1) - closes.end());
+        int ans = n - (lower_bound(closes.begin(), closes.end(), s + 1) - closes.begin());
         cout << (ans >= v ? "YES" : "NO") << endl;
     }
 }
