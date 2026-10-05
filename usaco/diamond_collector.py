@@ -1,3 +1,4 @@
+# https://usaco.org/index.php?page=viewproblem2&cpid=639
 with open("diamond.in", "r") as read:
     lines = read.readlines()
     n, k = map(int, lines[0].strip().split())
