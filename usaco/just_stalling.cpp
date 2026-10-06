@@ -33,7 +33,7 @@ int main() {
     for (int i = 0; i < n; i++)
         cin >> stalls[i];
 
-    sort(cows);
+    sort(cows.begin(), cows.end());
 
     for (int i = n-1; i >= 0; i--) 
         ans *= count_bigger(cows[i]) - (n-1 - i);
