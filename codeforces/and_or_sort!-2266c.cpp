@@ -11,14 +11,17 @@ int main() {
   int t;
   cin >> t;
 
+  vector<vector<int>> S(t);
   for (int i = 0; i < t; i++) {
     int n;
-    vector<int> binstr(n);
+    vector<int> s(n);
     cin >> n;
 
     for (int j = 0; j < n; j++)
-      cin >> binstr[j];
+      cin >> s[j];
 
-    
+    S.push_back(s);
   }
+
+  for (int i = 0; i < )
 }
