@@ -5,12 +5,7 @@
 
 using namespace std;
 
-int n;
-int ans = 1;
-
-vector<int> cows(n), stalls(n);
-
-int count_bigger(int x) {
+int count_bigger(const vector<int> &stalls, int &n, int x) {
     int cnt = 0;
 
     for (int i = 0; i < n; i++)
@@ -20,13 +15,16 @@ int count_bigger(int x) {
     return cnt;
 }
 
-int main() {
+signed main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
-    cout.tie(nullptr);
 
+    int n;
     cin >> n;
 
+    int ans = 1;
+    
+    vector<int> cows(n), stalls(n);
     for (int i = 0; i < n; i++)
         cin >> cows[i];
 
@@ -36,8 +34,7 @@ int main() {
     sort(cows.begin(), cows.end());
 
     for (int i = n-1; i >= 0; i--) 
-        ans *= count_bigger(cows[i]) - (n-1 - i);
+        ans *= count_bigger(stalls, n, cows[i]) - (n-1 - i);
     
-
     cout << ans << "\n";
 }
