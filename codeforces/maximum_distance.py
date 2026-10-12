@@ -9,8 +9,8 @@ max_dist = 0
 
 for i in range(n):
     for j in range(i+1, n):
-        cur = (X[i] - X[j]) ** 2 + (Y[i] - Y[j]) ** 2
+        dist = (X[i] - X[j]) ** 2 + (Y[i] - Y[j]) ** 2
         
-        max_dist = max(max_dist, cur)
+        max_dist = max(max_dist, dist)
 
 stdout.write(f"{max_dist}\n")
