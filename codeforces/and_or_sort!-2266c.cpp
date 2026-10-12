@@ -1,5 +1,5 @@
-// 1000
-// continue
+// https://codeforces.com/problemset/problem/2266/C; 1000; 10/10/2026
+// greedy, strings, complete search
 #include <bits/stdc++.h>
 
 using namespace std;
@@ -11,17 +11,29 @@ int main() {
   int t;
   cin >> t;
 
-  vector<vector<int>> S(t);
-  for (int i = 0; i < t; i++) {
-    int n;
-    vector<int> s(n);
+  while (t--) {
+    int n, z = 0, o = 0, ans = 1e9;
+    string s;
     cin >> n;
+    cin >> s;
 
-    for (int j = 0; j < n; j++)
-      cin >> s[j];
+    for (const auto &ch : s)
+      z += (ch == '0');
 
-    S.push_back(s);
+    if (s[0] == '1') {
+      cout << z << endl;
+      continue;
+    }
+
+    for (const auto &ch : s) {
+      if (ch == '1')
+        o++;
+      else
+        z--;
+
+      ans = min(ans, o + z);
+    }
+
+    cout << ans << endl;
   }
-
-  for (int i = 0; i < )
 }
