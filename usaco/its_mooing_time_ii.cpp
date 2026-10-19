@@ -1,5 +1,4 @@
 // https://usaco.org/index.php?page=viewproblem2&cpid=1468
-// resume
 #include <iostream>
 #include <vector>
 

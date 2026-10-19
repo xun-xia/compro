@@ -1,6 +1,5 @@
 // https://usaco.org/current/current/index.php?page=viewproblem2&cpid=1181
 // 9/25/2026
-// resume
 #include <iostream>
 #include <vector>
 using namespace std;

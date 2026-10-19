@@ -1,5 +1,4 @@
 # https://usaco.org/index.php?page=viewproblem2&cpid=1371
-# resume
 
 from collections import Counter
 from sys import stdin, stdout
