@@ -1,4 +1,4 @@
-// https://codeforces.com/problemset/problem/2259/A; 800; 10/20/2026; resume
+// https://codeforces.com/problemset/problem/2259/A; 800; 10/20/2026
 // brute force, greedy, two pointers
 #include <bits/stdc++.h>
 
