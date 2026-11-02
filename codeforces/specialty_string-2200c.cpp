@@ -1,5 +1,5 @@
-// 900
-// started 10/6/2026; resume
+// https://codeforces.com/problemset/problem/2200/C; 900; 10/6/2026
+// brute force, greedy, strings
 #include <bits/stdc++.h>
 
 using namespace std;
@@ -9,6 +9,7 @@ int main() {
   cin.tie(nullptr);
 
   int t;
+  cin >> t;
 
   while (t--) {
     int n;
@@ -16,9 +17,15 @@ int main() {
     cin >> n;
     cin >> s;
 
-    // i < j; s[i] == s[j]
-    // try freq counter for s; if a unique character c in s has an odd number of
-    // occurances, then NO; else YES
-    // doesnt work because s[k] == * for i < k < j
+    string stack;
+
+    for (const auto &c : s) {
+      if (!stack.empty() && stack.back() == c)
+        stack.pop_back();
+      else
+        stack.push_back(c);
+    }
+
+    cout << (stack.empty() ? "yes" : "no") << '\n';
   }
 }
